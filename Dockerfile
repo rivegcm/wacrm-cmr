@@ -51,5 +51,5 @@ COPY --from=builder --chown=nextjs:nextjs /app/.next/static ./.next/static
 COPY --from=builder --chown=nextjs:nextjs /app/public ./public
 
 USER nextjs
-EXPOSE 3000
+EXPOSE 3001
 CMD ["node", "server.js"]
