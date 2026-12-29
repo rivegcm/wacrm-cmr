@@ -42,7 +42,7 @@ WORKDIR /app
 ENV NODE_ENV=production \
     NEXT_TELEMETRY_DISABLED=1 \
     PORT=3001 \
-    HOSTNAME=0.0.0.0
+    HOSTNAME=192.168.18.98
 
 RUN addgroup -S nextjs && adduser -S nextjs -G nextjs
 
